@@ -17,14 +17,15 @@ Every week: learn, build, improve.
 
 ### Completed
 
-- ✅ None
+- ✅ WSL (Windows Subsystem for Linux)
 
 ### Currently Learning
 
-- 🔄 Internet Fundamentals 
+- 🔄 The Linux Command Line For Beginners
 
 ### Next Up
 
+- ⏳ Internet Fundamentals 
 - ⏳ HTML Fundamentals 
 - ⏳ CSS Fundamentals
 - ⏳ JavaScript Foundations
@@ -49,6 +50,19 @@ Not an expert yet.
 
 Getting better every week.
 
+## 🛠️ Environment
+
+- 🪟 Windows 11
+- 🐧 Ubuntu 26.04 (WSL)
+
+### 🐧 Why Linux & WSL?
+
+As I continue my frontend development journey, I chose to learn Linux alongside Windows because many modern development tools, servers, and deployment environments are built around Linux. The Linux environment is closer to cloud servers and production systems.
+
+Instead of maintaining a separate Linux installation, I use **Windows Subsystem for Linux (WSL)**. It allows me to work in a real Linux environment while keeping the convenience of Windows.
+
+- Best of both worlds: Windows for everyday use, Linux for development.
+
 ## 🌱 One lesson I've learned
 
 I used to spend too much time trying to make things perfect.
@@ -71,7 +85,7 @@ One of my favorite parts of learning is finding better solutions than the ones I
 
 - 🏋️ Fitness
 
-- 📚 Learning
+- 📚 Learning 
 
 - ☕ Coffee
 
@@ -87,20 +101,16 @@ My goal is to become experienced through consistent learning, building, and impr
 
 ## 📂 What You'll Find Here
 
-✅ Projects
-✅ Learnings
-✅ Notes
-✅ Progress
+- ✅ Notes
+- ✅ Progress
+- ✅ Projects
+- ✅ Learnings
 
 ## 🌐 Connect With Me
 
-<p align="center">
-  <a href="https://roadmap.sh/u/avijayakumarraja">@Roadmap.sh</a>
-   // 
-  <a href="https://www.linkedin.com/in/addanki-vijaya-kumar-raja/">@Linkedin</a>
-   // 
-  <a href="https://github.com/VijayaKumarRaja-Addanki">@Github</a>
-</p>
+- [@Github](https://github.com/VijayaKumarRaja-Addanki)
+- [@Linkedin](https://www.linkedin.com/in/addanki-vijaya-kumar-raja/)
+- [@Roadmap.sh](https://roadmap.sh/u/avijayakumarraja)
 
 ## ✨ Personal Motto
 
